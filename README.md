@@ -1,5 +1,12 @@
 #### React, .NET 5 e EF Core
 
+## Creditos
+
+[vsandrade](https://github.com/vsandrade)<br>
+link github [vsandrade/react-dotnetcore-efcore](https://github.com/vsandrade/react-dotnetcore-efcore)<br>
+
+
+
 ## Seja Full-Stack com REACT e .NET 5 + EF Core - Parte 1 - [Curso da Udemy](http://www.udemy.com/course/seja-full-stack-com-react-redux-e-aspnetcore-efcore/?referralCode=3124A220F7F61A954F96).
 
 This is all of the files for our Course about React, WebAPI and More
